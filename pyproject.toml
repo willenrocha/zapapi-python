@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zapapi"
+version = "1.0.0"
+description = "SDK oficial Python para a API ZapApi — WhatsApp para desenvolvedores"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "INOVIX", email = "dev@zapapi.net"}]
+requires-python = ">=3.9"
+dependencies = ["httpx>=0.24.0"]
+keywords = ["whatsapp", "zapapi", "api", "messaging"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Communications :: Chat",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://zapapi.net"
+Repository = "https://github.com/willenrocha/zapapi-python"
+Documentation = "https://docs.zapapi.net/sdks/python"
